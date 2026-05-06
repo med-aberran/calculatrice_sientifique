@@ -1,6 +1,6 @@
 /* ============================================================
  *            CALCULATRICE INTERACTIVE EN C
- *       Version commentée — Mohamed Aberran, EST Tétouan
+ *       Version final — Mohamed Aberran, EST Tétouan
  * ============================================================ */
 
 /* Permet d'utiliser les constantes mathématiques comme M_PI (π) */
